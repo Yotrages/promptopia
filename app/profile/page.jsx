@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useSession } from "next-auth/react";
-import { useRouter } from "next/navigation"; // Use from "next/navigation" instead
+import { useRouter } from "next/navigation"; 
 import Profile from "@components/Profile";
 
 const MyProfile = () => {
@@ -11,7 +11,6 @@ const MyProfile = () => {
   const [posts, setPosts] = useState([]);
 
   useEffect(() => {
-    // Redirect to login if no session after the component has mounted
     if (status === "unauthenticated" && !session?.user) {
       router.push("/");
     }
@@ -51,7 +50,7 @@ const MyProfile = () => {
     }
   };
 
-  if (status === "loading") return <div>Loading...</div>; // Show loading state while session is being loaded
+  if (status === "loading") return <div>Loading...</div>; 
 
   return (
     <Profile

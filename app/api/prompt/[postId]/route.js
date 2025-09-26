@@ -1,4 +1,3 @@
-// GET
 import { connectToDB } from "@utils/database";
 import Prompt from "@models/prompt";
 
@@ -14,7 +13,6 @@ export const GET = async ({ params }) => {
     }
 }
 
-// Patch
 
 export const PATCH = async (request, { params }) => {
     const { prompt, tag} = await request.json();
@@ -36,7 +34,6 @@ export const PATCH = async (request, { params }) => {
     }
 }
 
-// Delete
 
 export const Delete = async ({params}) => {
     try {

@@ -35,10 +35,10 @@ const Feed = () => {
       try {
         const response = await fetch('/api/prompt');
         const data = response.json();
-        setPosts(data || []); // Ensure posts is always an array
+        setPosts(data || []); 
       } catch (error) {
         console.error("Error fetching posts:", error);
-        setPosts([]); // Set to empty array if there's an error
+        setPosts([]); 
       }
     };
     fetchPosts();

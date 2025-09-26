@@ -23,12 +23,10 @@ const handler = NextAuth({
             try {
                 await connectToDB();
 
-                // Check if the user exists
                 const userExists = await User.findOne({
                     email: profile.email,
                 });
 
-                // If not, create a new user
                 if (!userExists) {
                     await User.create({
                         email: profile.email,
